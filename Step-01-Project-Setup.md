@@ -1,6 +1,6 @@
 #### Step 1 - Project Setup
 
-1. Flip through the code, see what's inside.
+Flip through the code, see what's inside.
 
 **GOAL**
 

@@ -1,1 +1,1 @@
-Welcome to the phpsummercamp-doctrine wiki!
+Welcome to Doctrine!

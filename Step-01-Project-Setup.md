@@ -1,8 +1,12 @@
-### Step 1 - Project Setup
+## Step 1 - Project Setup
 
 1. Flip through the code, see what's inside.
 2. Create database with `doctrine:database:create` command.
 
-**GOAL**
+### Goal
 
 Get familiar with the project.
+
+### Extra Credit
+
+* Drop database. :imp:

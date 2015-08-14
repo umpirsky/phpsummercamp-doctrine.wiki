@@ -4,7 +4,7 @@
 2. Create new action `createAction()` in `ProductController`.
 3. Create new view in `Resources/views/Product/create.html.twig`:
 
-```
+```twig
 {% extends 'base.html.twig' %}
 
 {% block body %}

@@ -2,6 +2,33 @@
 
 1. Create a new controller in `AppBundle/Controller/ProductController.php`.
 2. Create new action `createAction()` in `ProductController`.
+3. Create new view in `Resources/views/Product/create.html.twig`:
+
+```
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    <h1>Creating new product</h1>
+
+    <form class="form-vertical" action="/product/create" method="post">
+        <div class="form-group">
+            <input name="name" type="text" class="form-control" placeholder="Name">
+        </div>
+        <div class="form-group">
+            <div class="input-group">
+                <input name="price" type="number" class="form-control" placeholder="Price">
+                <div class="input-group-addon">kn</div>
+            </div>
+        </div>
+        <div class="form-group">
+            <textarea name="description" class="form-control" placeholder="Description"></textarea>
+        </div>
+        <div class="form-group">
+            <button type="submit" class="btn btn-default">Create</button>
+        </div>
+    </form>
+{% endblock %}
+```
 
 ### Goal
 

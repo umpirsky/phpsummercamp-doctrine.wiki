@@ -1,9 +1,35 @@
 ## Step 3 - Create Product
 
 1. Create a new controller in `AppBundle/Controller/ProductController.php`.
-2. Create new action `createAction()` in `ProductController`.
-3. Create new view in `Resources/views/Product/create.html.twig`:
+2. Create new action `createAction()` in `ProductController`:
+```php
+<?php
 
+namespace AppBundle\Controller;
+
+use AppBundle\Entity\Product;
+use Sensio\Bundle\FrameworkExtraBundle\Configuration\Route;
+use Symfony\Bundle\FrameworkBundle\Controller\Controller;
+use Symfony\Component\HttpFoundation\Request;
+
+class ProductController extends Controller
+{
+    /**
+     * @Route("/product/create")
+     */
+    public function createAction(Request $request)
+    {
+        if ($request->isMethod('POST')) {
+            // TODO: Create product
+
+            return $this->redirect('/');
+        }
+
+        return $this->render('Product/create.html.twig');
+    }
+}
+```
+3. Create new view in `Resources/views/Product/create.html.twig`:
 ```twig
 {% extends 'base.html.twig' %}
 

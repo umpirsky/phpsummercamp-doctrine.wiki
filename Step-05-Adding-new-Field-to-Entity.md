@@ -1,9 +1,10 @@
 ## Step 5 - Adding new Field to Entity
 
 1. Add `createdAt` field to `Product` entity.
-2. Update schema with `doctrine:schema:update` command.
-3. Create some products on `/product/create` page.
-4. Render `product.createdAt` in `Resources/views/Product/index.html.twig`.
+2. Set default value in `Product` entity constructor.
+3. Update schema with `doctrine:schema:update` command.
+4. Create some products on `/product/create` page.
+5. Render `product.createdAt` in `Resources/views/Product/index.html.twig`.
 
 ### Goal
 

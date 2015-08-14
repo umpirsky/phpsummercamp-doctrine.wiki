@@ -2,6 +2,7 @@
 
 1. Create a new controller in `AppBundle/Controller/ProductController.php`.
 2. Create new action `createAction()` in `ProductController`:
+
 ```php
 <?php
 
@@ -30,6 +31,7 @@ class ProductController extends Controller
 }
 ```
 3. Create new view in `Resources/views/Product/create.html.twig`:
+
 ```twig
 {% extends 'base.html.twig' %}
 

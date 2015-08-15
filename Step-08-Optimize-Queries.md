@@ -1,0 +1,8 @@
+## Step 8 - Optimize Queries
+
+1. Profile `/product` page, note number of queries executed.
+2. Join products and categories in order to lower number of queries.
+
+### Goal
+
+Lower number of queries executed on `/product` page.

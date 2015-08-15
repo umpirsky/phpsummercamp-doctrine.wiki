@@ -7,3 +7,7 @@
 ### Goal
 
 `Category` and `Product` have bidirectional association mapping.
+
+### Extra Credit
+
+* Customize join column names.

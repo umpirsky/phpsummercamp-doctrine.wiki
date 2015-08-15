@@ -2,10 +2,11 @@
 
 1. Add many-to-one relationship in `Product` entity.
 2. Update schema with `doctrine:schema:update` command.
+3. Update product creation page to be able to define product category.
 
 ### Goal
 
-`Product` have category association mapping.
+Be able to categorize products.
 
 ### Extra Credit
 

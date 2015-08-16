@@ -1,0 +1,10 @@
+## Step 12 - Caching
+
+1. Cache products listed on `/product`.
+2. Add new product, make sure list is cached.
+3. Clear result cache with `orm:clear-cache:result`.
+
+### Goal
+
+Make products page load faster.
+

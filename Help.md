@@ -30,7 +30,7 @@ branch, just change this to anything else, like `i-luv-bananas`.
 ### Which step to switch to?
 
 | If we're starting this step | Switch to this branch |
-| --------------------------- |:---------------------:|
+| --------------------------- | --------------------- |
 | Step 1 Project Setup | step01-project-setup |
 | Step 2 First Entity | step02-first-entity |
 | Step 3 Create Product | step03-create-product |

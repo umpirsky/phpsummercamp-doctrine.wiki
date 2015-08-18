@@ -29,16 +29,17 @@ branch, just change this to anything else, like `i-luv-bananas`.
 
 ### Which step to switch to?
 
-If we're starting this step | Switch to this branch
-Step 1 Project Setup | step01-project-setup
-Step 2 First Entity | step02-first-entity
-Step 3 Create Product | step03-create-product
-Step 4 List Products | step04-list-products
-Step 5 Adding new Field to Entity | step05-adding-new-field-to-entity
-Step 6 Category Entity | step06-category-entity
-Step 7 First Relationship | step07-first-relation
-Step 8 Optimize Queries | step08-optimize-queries
-Step 9 More Queries | step09-more-queries
-Step 10 Repository Class | step10-repository-class
-Step 11 DQL | step11-dql
-Step 12 Caching | step12-caching
+| If we're starting this step | Switch to this branch |
+| --------------------------- |:---------------------:|
+| Step 1 Project Setup | step01-project-setup |
+| Step 2 First Entity | step02-first-entity |
+| Step 3 Create Product | step03-create-product |
+| Step 4 List Products | step04-list-products |
+| Step 5 Adding new Field to Entity | step05-adding-new-field-to-entity |
+| Step 6 Category Entity | step06-category-entity |
+| Step 7 First Relationship | step07-first-relation |
+| Step 8 Optimize Queries | step08-optimize-queries |
+| Step 9 More Queries | step09-more-queries |
+| Step 10 Repository Class | step10-repository-class |
+| Step 11 DQL | step11-dql |
+| Step 12 Caching | step12-caching |

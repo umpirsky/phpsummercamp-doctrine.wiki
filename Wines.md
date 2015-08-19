@@ -8,7 +8,7 @@
 | Alba               | White    |
 | Merlot             | White    |
 | Teran              | Red      |
-| Rose violetta      | Red      |
-| Pinot sivi         | White    |
+| Rose Violetta      | Red      |
+| Pinot Sivi         | White    |
 | Teran              | Red      |
 | Ponente            | White    |

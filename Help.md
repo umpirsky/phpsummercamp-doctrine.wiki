@@ -42,4 +42,5 @@ branch, just change this to anything else, like `i-luv-bananas`.
 | Step 9 More Queries               | step09-more-queries               |
 | Step 10 Repository Class          | step10-repository-class           |
 | Step 11 DQL                       | step11-dql                        |
-| Step 12 Caching                   | step12-caching                    |
+| Step 12 Data Fixtures             | step12-data-fixtures              |
+| Step 13 Caching                   | step13-caching                    |

@@ -1,4 +1,4 @@
 ### The Doctrine Project
 
-* DBAL: Database Abstraction Layer
-* ORM: Object Relational Mapper
+* **DBAL**: Database Abstraction Layer
+* **ORM**: Object Relational Mapper

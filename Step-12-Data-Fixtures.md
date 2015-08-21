@@ -10,3 +10,7 @@
 ### Goal
 
 Have handy data fixtures in place.
+
+### Extra Credit
+
+Generate interestnig product descriptions with [Faker](https://github.com/fzaninotto/Faker).

@@ -12,4 +12,4 @@ If you done everything properly, you should see product creation times in the li
 
 ### Extra Credit
 
-* Add `updatedAt` field to `Product` entity.
+* Handle different timezones.

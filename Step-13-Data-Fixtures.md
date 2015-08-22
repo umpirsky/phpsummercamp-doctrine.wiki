@@ -1,4 +1,4 @@
-## Step 12 - Data Fixtures
+## Step 13 - Data Fixtures
 
 1. Register the Bundle `DoctrineFixturesBundle` in `AppKernel.php`.
 2. Create `AppBundle/DataFixtures/ORM/LoadProductData.php` to load product data.

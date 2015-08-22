@@ -42,7 +42,8 @@ branch, just change this to anything else, like `i-luv-bananas`.
 | Step 9 More Queries               | step09-more-queries               |
 | Step 10 Repository Class          | step10-repository-class           |
 | Step 11 DQL                       | step11-dql                        |
-| Step 12 Data Fixtures             | step12-data-fixtures              |
-| Step 13 Database Migrations       | step13-database-migrations        |
-| Step 14 Events                    | step14-events                     |
-| Step 15 Caching                   | step15-caching                    |
+| Step 12 Update Product            | step12-update-product             |
+| Step 13 Data Fixtures             | step13-data-fixtures              |
+| Step 14 Database Migrations       | step14-database-migrations        |
+| Step 15 Events                    | step15-events                     |
+| Step 16 Caching                   | step16-caching                    |

@@ -20,7 +20,7 @@ The first command removes all your work and the second command actually
 switches you to the new starting point.
 
 ```bash
-git clean -f && git reset HEAD . && git checkout . && git clean -fd
+git clean -fd && git reset HEAD . && git checkout .
 git checkout -b working origin/step03-create-product
 ```
 

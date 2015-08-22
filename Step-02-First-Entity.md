@@ -1,6 +1,43 @@
 ## Step 2 - First Entity
 
-1. Create a new `Product` entity in `AppBundle/Entity/Product.php`.
+1. Create a new `Product` entity in `AppBundle/Entity/Product.php`:
+
+```php
+<?php
+
+namespace AppBundle\Entity;
+
+use Doctrine\ORM\Mapping as ORM;
+
+/**
+ * @ORM\Entity
+ */
+class Product
+{
+    /**
+     * @ORM\Column(type="integer")
+     * @ORM\Id
+     * @ORM\GeneratedValue(strategy="AUTO")
+     */
+    public $id;
+
+    /**
+     * @ORM\Column(type="string")
+     */
+    public $name;
+
+    /**
+     * @ORM\Column(type="decimal", scale=2)
+     */
+    public $price;
+
+    /**
+     * @ORM\Column(type="text")
+     */
+    public $description;
+}
+```
+
 2. Start with defining `name`, `price` and `description` fields.
 3. Create schema with `doctrine:schema:create` command.
 

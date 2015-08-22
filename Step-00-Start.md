@@ -1,3 +1,3 @@
 ### Welcome to Doctrine!
 
-MAKE SURE YOU'RE ALL SETUP!!!!!
+Make sure you're all setup!!!

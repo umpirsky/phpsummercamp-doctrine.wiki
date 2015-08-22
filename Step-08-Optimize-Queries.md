@@ -6,3 +6,7 @@
 ### Goal
 
 Lower number of queries executed on `/product` page.
+
+### Extra Credit
+
+Add 3 Istrian wines that are not on the list. :bowtie:

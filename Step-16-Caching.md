@@ -1,4 +1,4 @@
-## Step 14 - Caching
+## Step 16 - Caching
 
 1. Cache products listed on `/product`.
 2. Add new product, make sure list is cached.

@@ -14,3 +14,7 @@ Have handy data fixtures in place.
 ### Extra Credit
 
 Generate interestnig product descriptions with [Faker](https://github.com/fzaninotto/Faker).
+
+### Help
+
+Stuck? See [help](https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help) to easily switch to the next step.

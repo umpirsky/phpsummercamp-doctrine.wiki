@@ -10,3 +10,7 @@ List products by category.
 ### Extra Credit
 
 * Achieve same functionality without using doctrine query builder (what are pros and cons?).
+
+### Help
+
+Stuck? See [help](https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help) to easily switch to the next step.

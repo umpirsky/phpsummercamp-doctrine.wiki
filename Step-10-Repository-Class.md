@@ -11,3 +11,7 @@ Put `ProductController` on a diet. :smirk:
 ### Extra Credit
 
 * Crate `CategoryRepository`.
+
+### Help
+
+Stuck? See [help](https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help) to easily switch to the next step.

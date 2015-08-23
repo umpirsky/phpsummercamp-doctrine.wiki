@@ -10,3 +10,7 @@ Lower number of queries executed on `/product` page.
 ### Extra Credit
 
 Add 3 Istrian wines that are not on the list to database. :cocktail:
+
+### Help
+
+Stuck? See [help](https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help) to easily switch to the next step.

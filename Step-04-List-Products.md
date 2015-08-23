@@ -53,3 +53,7 @@ If you done everything properly, you should be able to list existing products.
 ### Extra Credit
 
 * Order products by name.
+
+### Help
+
+Stuck? See [help](https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help) to easily switch to the next step.

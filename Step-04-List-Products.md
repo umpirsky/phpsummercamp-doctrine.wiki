@@ -52,4 +52,4 @@ If you done everything properly, you should be able to list existing products.
 
 ### Extra Credit
 
-* Add product details page.
+* Order products by name.

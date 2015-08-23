@@ -10,3 +10,7 @@ Get familiar with the project.
 ### Extra Credit
 
 * Drop database. :imp:
+
+### Help
+
+Stuck? https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help

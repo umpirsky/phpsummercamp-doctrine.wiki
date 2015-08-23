@@ -13,4 +13,4 @@ Get familiar with the project.
 
 ### Help
 
-Stuck? https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help
+Stuck? See [help](https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help) to easily switch to a step.

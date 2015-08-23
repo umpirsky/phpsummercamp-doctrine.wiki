@@ -49,3 +49,7 @@ Schema with `Product` table created.
 
 * Define name and description field length.
 * Make table name lowercase: `product`.
+
+### Help
+
+Stuck? See [help](https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help) to easily switch to the next step.

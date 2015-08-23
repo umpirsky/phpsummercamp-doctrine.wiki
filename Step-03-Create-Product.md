@@ -65,3 +65,7 @@ If you done everything properly, you should be able to create new products.
 ### Extra Credit
 
 * Add basic data validation.
+
+### Help
+
+Stuck? See [help](https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help) to easily switch to the next step.

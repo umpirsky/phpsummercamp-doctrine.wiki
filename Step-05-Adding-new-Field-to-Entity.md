@@ -13,3 +13,7 @@ If you done everything properly, you should see product creation times in the li
 ### Extra Credit
 
 * Handle different timezones.
+
+### Help
+
+Stuck? See [help](https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help) to easily switch to the next step.

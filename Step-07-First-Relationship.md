@@ -11,3 +11,7 @@ Be able to categorize products.
 ### Extra Credit
 
 * Customize join column names.
+
+### Help
+
+Stuck? See [help](https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help) to easily switch to the next step.

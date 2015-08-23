@@ -12,3 +12,7 @@ Master database migrations.
 ### Extra credit
 
 Set `updatedAt` from database migration to current time.
+
+### Help
+
+Stuck? See [help](https://github.com/umpirsky/phpsummercamp-doctrine/wiki/Help) to easily switch to the next step.

@@ -37,9 +37,9 @@ class Product
     public $description;
 }
 ```
+[Annotations reference](http://doctrine-orm.readthedocs.org/en/latest/reference/annotations-reference.html) is your friend. ;)
 
-2. Start with defining `name`, `price` and `description` fields.
-3. Create schema with `doctrine:schema:create` command.
+2. Create schema with `doctrine:schema:create` command.
 
 ### Goal
 

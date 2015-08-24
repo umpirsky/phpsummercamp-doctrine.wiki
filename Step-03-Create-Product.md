@@ -30,7 +30,8 @@ class ProductController extends Controller
     }
 }
 ```
-3. Create new view in `Resources/views/Product/create.html.twig`:
+3. Fix TODO in the code by creating product there.
+4. Create new view in `Resources/views/Product/create.html.twig`:
 
 ```twig
 {% extends 'base.html.twig' %}

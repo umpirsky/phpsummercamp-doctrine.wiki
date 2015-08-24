@@ -20,7 +20,7 @@ sh installation/run.sh
 ```
 
 D) You should be able to go to
-`http://doctrine.phpsc/` and see a page about battling ships!
+`http://doctrine.phpsc/` and see a page about wine tasting!
 
 E) Make sure you have a nice editor on your system and you're
 able to see and edit the files on the virtual machine. If the

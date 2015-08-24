@@ -49,6 +49,7 @@ Schema with `Product` table created.
 
 * Define name and description field length.
 * Make table name lowercase: `product`.
+* Change the default column/table naming to automatically be underscored (so extra credit it is actually a homework). :laughing:
 
 ### Help
 

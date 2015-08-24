@@ -1,6 +1,6 @@
 ## Step 7 - First Relationship
 
-1. Add many-to-one relationship in `Product` entity.
+1. Add many-to-one relationship in `Product` entity, [documentation](http://doctrine-orm.readthedocs.org/en/latest/reference/annotations-reference.html) is your friend.
 2. Update schema with `doctrine:schema:update` command.
 3. Update product creation page to be able to define product category.
 

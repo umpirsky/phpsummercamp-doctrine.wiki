@@ -11,6 +11,7 @@ Be able to categorize products.
 ### Extra Credit
 
 * Customize join column names.
+* Make the relationship required in the database.
 
 ### Help
 

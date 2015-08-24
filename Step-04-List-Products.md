@@ -17,7 +17,8 @@ public function indexAction()
     );
 }
 ```
-2. Create new view in `Resources/views/Product/index.html.twig`:
+2. Fix `TODO` in the code by getting product repository and using it to fetch all products.
+3. Create new view in `Resources/views/Product/index.html.twig`:
 
 ```twig
 {% extends 'base.html.twig' %}
@@ -45,6 +46,7 @@ public function indexAction()
     </table>
 {% endblock %}
 ```
+4. Replace dummy data with real product data.
 
 ### Goal
 
